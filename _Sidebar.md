@@ -6,7 +6,7 @@ Modelo conceptual
 
 Análisis
 * [Requerimientos](https://github.com/juancangrejo04/Proyecto-gestor-metodologias-y-tareas/wiki/Requerimientos)
-* [Casos de uso]()
+* [Casos de uso](https://github.com/juancangrejo04/Proyecto-gestor-metodologias-y-tareas/wiki/Casos-de-uso)
 
 ***
 
