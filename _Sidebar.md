@@ -1,6 +1,6 @@
 Modelo conceptual 
 * [Enunciado del proyecto]()
-* [Modelo conceptual]()
+* [Modelo conceptual](https://github.com/juancangrejo04/Proyecto-gestor-metodologias-y-tareas/wiki/Modelo-conceptual)
 
 ***
 
