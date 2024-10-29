@@ -13,7 +13,7 @@ Análisis
 Diseño 
 
 * [Diagrama de casos de uso]()
-* [Diagrama de clases]()
+* [Diagrama de clases](https://github.com/juancangrejo04/Proyecto-gestor-metodologias-y-tareas/wiki/Diagrama-de-clases)
 
 ***
 
