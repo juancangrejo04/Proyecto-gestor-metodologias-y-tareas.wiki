@@ -19,6 +19,6 @@ Diseño
 
 Plan de pruebas
 
-* [Plan de pruebas]()
+* [Plan de pruebas](https://github.com/juancangrejo04/Proyecto-gestor-metodologias-y-tareas/wiki/Plan-de-pruebas)
 
 
